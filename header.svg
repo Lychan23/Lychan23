@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="218" viewBox="0 0 880 218" fill="none">
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="880" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" style="stop-color:#08090C;stop-color:oklch(0.140 0.008 265)"/>
+      <stop offset="100%" style="stop-color:#0D1015;stop-color:oklch(0.172 0.012 265)"/>
+    </linearGradient>
+    <radialGradient id="softWash" cx="84%" cy="18%" r="72%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-opacity="0.42" style="stop-color:#1E314C;stop-color:oklch(0.310 0.055 258)"/>
+      <stop offset="65%" stop-opacity="0.10" style="stop-color:#1E314C;stop-color:oklch(0.310 0.055 258)"/>
+      <stop offset="100%" stop-opacity="0" style="stop-color:#08090C;stop-color:oklch(0.140 0.008 265)"/>
+    </radialGradient>
+    <clipPath id="bounds">
+      <rect x="0.5" y="0.5" width="879" height="217" rx="14"/>
+    </clipPath>
+    <style>
+      .t {
+        font-family: 'Inter', 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        text-rendering: geometricPrecision;
+      }
+      .pri { fill: #F6F7F9; fill: oklch(0.975 0.003 265); }
+      .sec { fill: #B6B9C0; fill: oklch(0.785 0.010 265); }
+      .mut { fill: #888C94; fill: oklch(0.640 0.012 265); }
+      .border { stroke: #272A30; stroke: oklch(0.285 0.012 265); }
+      .pill-bg { fill: #17191F; fill: oklch(0.215 0.012 265); stroke: #2F333A; stroke: oklch(0.320 0.014 265); }
+    </style>
+  </defs>
+
+  <g clip-path="url(#bounds)">
+    <rect width="880" height="218" fill="url(#surface)"/>
+    <rect width="880" height="218" fill="url(#softWash)"/>
+
+    <!-- Top metadata row: aligned strictly at x=36 and x=844 -->
+    <text x="36" y="42" class="t mut" font-size="12.5" font-weight="500" letter-spacing="0.01em">Jakarta, Indonesia</text>
+    <text x="844" y="42" text-anchor="end" class="t mut" font-size="12.5" font-weight="500" letter-spacing="0.01em">2026</text>
+
+    <!-- Primary wordmark -->
+    <text x="36" y="122" class="t pri" font-size="66" font-weight="900" letter-spacing="-2.6px">Lychan23</text>
+
+    <!-- Crisp readable tagline -->
+    <text x="36" y="158" class="t sec" font-size="17" font-weight="400" letter-spacing="-0.15px">
+      Full-stack, systems, and low-overhead AI tooling.
+    </text>
+
+    <!-- Bottom row: exact left x=36 and right x=844 -->
+    <text x="36" y="189" class="t mut" font-size="12.5" font-weight="500">TypeScript, Rust, Next.js, MCP</text>
+    <text x="844" y="189" text-anchor="end" class="t mut" font-size="12.5" font-weight="500">github.com/Lychan23</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="217" rx="14" class="border" stroke-width="1"/>
+</svg>
