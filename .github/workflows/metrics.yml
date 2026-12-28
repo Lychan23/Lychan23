@@ -1,0 +1,46 @@
+name: Metrics
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Profile metrics, languages & isometric calendar
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          base: "header, repositories"
+          config_timezone: Asia/Jakarta
+          config_padding: 2%
+          output_action: commit
+          committer_message: "chore: update metrics [skip ci]"
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_sections: most-used, recently-used
+
+      - name: Coding habits
+        uses: lowlighter/metrics@latest
+        with:
+          filename: habits.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
+          base: ""
+          config_timezone: Asia/Jakarta
+          config_padding: 2%
+          output_action: commit
+          committer_message: "chore: update habits [skip ci]"
+          plugin_habits: yes
+          plugin_habits_from: 200
