@@ -11,10 +11,10 @@
 <br/>
 
 <a href="https://x.com/lychan23">
-  <img src="https://img.shields.io/badge/X-@lychan23-0D1117?style=flat-square&logo=x&logoColor=white" alt="X / Twitter" />
+  <img src="https://img.shields.io/badge/X-@lychan23-0D1117?style=flat-square&logo=x&logoColor=white" alt="X" />
 </a>
-<a href="https://instagram.com/YOUR_IG_HANDLE">
-  <img src="https://img.shields.io/badge/IG-@YOUR__IG__HANDLE-0D1117?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+<a href="https://instagram.com/keiichi.end">
+  <img src="https://img.shields.io/badge/IG-@keiichi.end-0D1117?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 <a href="mailto:keiichi.businessoutreach@gmail.com">
   <img src="https://img.shields.io/badge/Email-keiichi.businessoutreach%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
@@ -32,9 +32,9 @@ location = "Indonesia"
 focus    = ["systems", "full-stack", "agent tooling", "low-overhead infra"]
 
 [shipping]
-derivly     = "private"
-mcp_budget  = "token & budget discipline for MCP workflows"
-crawler     = "custom HTTP-first Rust web crawler (no headless bloat)"
+derivly    = "private"
+mcp_budget = "token & budget discipline for MCP workflows"
+crawler    = "custom HTTP-first Rust web crawler (no headless bloat)"
 
 [principles]
 default  = "first principles over hype"
