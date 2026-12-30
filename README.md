@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<a href="https://x.com/lychan23"><img src="https://img.shields.io/badge/X-@lychan23-0D1117?style=flat-square&logo=x&logoColor=white" alt="X" /></a>&nbsp;&nbsp;<a href="https://instagram.com/keiichi.end"><img src="https://img.shields.io/badge/IG-@keiichi.end-0D1117?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>&nbsp;&nbsp;<a href="mailto:keiichi.businessoutreach@gmail.com"><img src="https://img.shields.io/badge/Email-keiichi.businessoutreach%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=lychan23&style=flat-square&color=161B22&labelColor=0D1117&label=views" alt="views" />
+<a href="https://x.com/lychan23"><img src="https://img.shields.io/badge/X-@lychan23-0D1117?style=flat-square&logo=x&logoColor=white" alt="X" /></a>&nbsp;&nbsp;<a href="https://instagram.com/keiichi.end"><img src="https://img.shields.io/badge/IG-@keiichi.end-0D1117?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>&nbsp;&nbsp;<a href="mailto:keiichi.businessoutreach@gmail.com"><img src="https://img.shields.io/badge/Email-keiichi%40derivly.app-0D1117?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=lychan23&style=flat-square&color=161B22&labelColor=0D1117&label=views" alt="views" />
 
 <br/><br/>
 
